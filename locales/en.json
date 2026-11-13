@@ -1,3 +1,9 @@
 {
-  "niconicoAdapter.searchFilters.site.label": "Site"
+  "niconicoAdapter.searchFilters.site.label": "Site",
+  "niconicoAdapter.metadata.site": "Site",
+  "niconicoAdapter.metadata.views": "Views",
+  "niconicoAdapter.metadata.viewsValue": "{value} views",
+  "niconicoAdapter.settings.views_format.label": "View count",
+  "niconicoAdapter.settings.views_format.options.full": "All digits (23,132,768 views)",
+  "niconicoAdapter.settings.views_format.options.compact": "Short (23M views)"
 }

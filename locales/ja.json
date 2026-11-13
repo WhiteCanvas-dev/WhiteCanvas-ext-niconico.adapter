@@ -1,3 +1,9 @@
 {
-  "niconicoAdapter.searchFilters.site.label": "サイト"
+  "niconicoAdapter.searchFilters.site.label": "サイト",
+  "niconicoAdapter.metadata.site": "サイト",
+  "niconicoAdapter.metadata.views": "再生数",
+  "niconicoAdapter.metadata.viewsValue": "{value} 回",
+  "niconicoAdapter.settings.views_format.label": "再生数の表示",
+  "niconicoAdapter.settings.views_format.options.full": "すべての桁（23,132,768 回）",
+  "niconicoAdapter.settings.views_format.options.compact": "短く（2313万 回）"
 }
