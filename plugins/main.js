@@ -5,15 +5,17 @@ var NICO_ICON = '<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" ari
   + '<text x="12" y="17" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif">N</text>'
   + '</svg>';
 
+var SITE_NAME = 'ニコニコ動画';
+
 app.hooks.register('app-started', function () {
   app.webBookmark.registerSite({
     pattern: 'nicovideo.jp',
-    name: 'ニコニコ動画',
+    name: SITE_NAME,
     svgIcon: NICO_ICON,
   });
   app.webBookmark.registerSite({
     pattern: 'nico.ms',
-    name: 'ニコニコ動画',
+    name: SITE_NAME,
     svgIcon: NICO_ICON,
   });
 });
@@ -23,5 +25,7 @@ app.hooks.register('web-bookmark:registered', function (payload) {
   var isNico = /nicovideo\.jp\/watch\/|nico\.ms\//.test(payload.sourceUrl);
   if (!isNico) return;
   app.metadata.set(payload.mediaId, '_web_content_type', 'video');
+  // site: の絞り込みで引けるよう、バッジと同じ名前をキー site に書く（youtube.adapter と同じキー。T188）
+  app.metadata.set(payload.mediaId, 'site', SITE_NAME);
   console.log('[niconico.adapter] registered: ' + payload.mediaId);
 });
