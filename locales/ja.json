@@ -5,5 +5,7 @@
   "niconicoAdapter.metadata.viewsValue": "{value} 回",
   "niconicoAdapter.settings.views_format.label": "再生数の表示",
   "niconicoAdapter.settings.views_format.options.full": "すべての桁（23,132,768 回）",
-  "niconicoAdapter.settings.views_format.options.compact": "短く（2313万 回）"
+  "niconicoAdapter.settings.views_format.options.compact": "短く（2313万 回）",
+  "niconicoAdapter.manifest.name": "ニコニコ Adapter",
+  "niconicoAdapter.manifest.description": "ニコニコ動画 URL の動画情報を web-bookmark に提供するアダプター。"
 }
