@@ -7,5 +7,5 @@
   "niconicoAdapter.settings.views_format.options.full": "All digits (23,132,768 views)",
   "niconicoAdapter.settings.views_format.options.compact": "Short (23M views)",
   "niconicoAdapter.manifest.name": "Niconico Adapter",
-  "niconicoAdapter.manifest.description": "An adapter that provides video information for Niconico URLs to web-bookmark."
+  "niconicoAdapter.manifest.description": "Niconico details for your web bookmarks: the site icon and view count."
 }
