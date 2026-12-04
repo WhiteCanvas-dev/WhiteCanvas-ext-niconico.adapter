@@ -5,7 +5,7 @@
   "description": "ニコニコ動画 URL の動画情報を web-bookmark に提供するアダプター。",
   "descriptionKey": "niconicoAdapter.manifest.description",
   "author": "WhiteCanvas Dev",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "minAppVersion": "0.1.0",
   "type": "extension",
   "permissions": ["media:read", "media:write", "metadata:write", "http:get"],

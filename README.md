@@ -1,8 +1,8 @@
 **English** | [日本語](README.ja.md)
 
-# ニコニコ Adapter
+# Niconico Adapter
 
-Recognizes Niconico Douga links you register as web bookmarks. It works with the core "Web ブックマーク登録" (Web bookmark) extension, which fetches the page title and thumbnail.
+Recognizes Niconico Douga links you register as web bookmarks. It works with the core "Web Bookmarks" extension, which fetches the page title and thumbnail.
 
 ## What it does
 
@@ -18,7 +18,7 @@ Register a Niconico Douga URL with the Web bookmark button in the icon panel. No
 
 ## Settings
 
-Change these under Settings → Extension → ニコニコ Adapter.
+Change these under Settings → Extension → Niconico Adapter.
 
 | Setting | What it controls | Default |
 |---|---|---|
@@ -27,9 +27,9 @@ Change these under Settings → Extension → ニコニコ Adapter.
 ## Good to know
 
 - The view count is fetched when you register the bookmark. To update it, use "Refresh info" in the right panel or "Refresh Metadata" in the right-click menu. Bookmarks registered with 1.1.4 or earlier get it the same way.
-- It does not fetch other details such as the uploader. The title and thumbnail come from the "Web ブックマーク登録" extension.
+- It does not fetch other details such as the uploader. The title and thumbnail come from the "Web Bookmarks" extension.
 - Bookmarks registered with an older version that has no site name get it when you use "Refresh info" or "Refresh Metadata". Until then, `site:ニコニコ動画` does not find them.
-- It needs the "Web ブックマーク登録" extension. In the Extension panel, it is listed under that extension.
+- It needs the "Web Bookmarks" extension. In the Extension panel, it is listed under that extension.
 - This extension is not bundled with WhiteCanvas. Install it from Browse in the Extension panel.
 
 ## Source
